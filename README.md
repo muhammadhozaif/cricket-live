@@ -1,4 +1,4 @@
-# CricketLive
+﻿# CricketLive
 
 A real-time cricket scores and series tracker built with React and Node.js, powered by the [cricapi.com](https://cricapi.com) free tier API.
 
@@ -30,7 +30,7 @@ A real-time cricket scores and series tracker built with React and Node.js, powe
 ## Project Structure
 
 ```
-cricket-app/
+CricketLive/
 ├── frontend/          # React + Vite app
 │   └── src/
 │       ├── components/    # Shared UI components
@@ -56,8 +56,8 @@ cricket-app/
 ### 1. Clone and install
 
 ```bash
-git clone <repo-url>
-cd cricket-app
+git clone https://github.com/muhammadhozaif/CricketLive.git
+cd CricketLive
 
 # Install backend dependencies
 cd backend && npm install
